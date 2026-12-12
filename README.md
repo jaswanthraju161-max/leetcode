@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/jaswanthraju161-max/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthraju161-max/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
@@ -59,5 +60,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/jaswanthraju161-max/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/jaswanthraju161-max/leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
