@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/jaswanthraju161-max/leetcode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/jaswanthraju161-max/leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/jaswanthraju161-max/leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/jaswanthraju161-max/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthraju161-max/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
 |  |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/jaswanthraju161-max/leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
