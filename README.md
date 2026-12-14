@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/jaswanthraju161-max/leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/jaswanthraju161-max/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/jaswanthraju161-max/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/jaswanthraju161-max/leetcode/tree/master/0344-reverse-string) |
@@ -67,11 +68,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [2390-removing-stars-from-a-string](https://github.com/jaswanthraju161-max/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Math
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jaswanthraju161-max/leetcode/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 ## Matrix
 |  |
@@ -84,5 +87,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [1009-complement-of-base-10-integer](https://github.com/jaswanthraju161-max/leetcode/tree/master/1009-complement-of-base-10-integer) |
 <!---LeetCode Topics End-->
