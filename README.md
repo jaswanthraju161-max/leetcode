@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/jaswanthraju161-max/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/jaswanthraju161-max/leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/jaswanthraju161-max/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0977-squares-of-a-sorted-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/jaswanthraju161-max/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Array
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/jaswanthraju161-max/leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/jaswanthraju161-max/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/jaswanthraju161-max/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/jaswanthraju161-max/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Hash Table
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/jaswanthraju161-max/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jaswanthraju161-max/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/jaswanthraju161-max/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/jaswanthraju161-max/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Queue
 |  |
 | ------- |
