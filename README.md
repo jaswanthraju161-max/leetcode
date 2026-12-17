@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/jaswanthraju161-max/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/jaswanthraju161-max/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/jaswanthraju161-max/leetcode/tree/master/0125-valid-palindrome) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/jaswanthraju161-max/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/jaswanthraju161-max/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -96,4 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/jaswanthraju161-max/leetcode/tree/master/0067-add-binary) |
 | [1009-complement-of-base-10-integer](https://github.com/jaswanthraju161-max/leetcode/tree/master/1009-complement-of-base-10-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/jaswanthraju161-max/leetcode/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/jaswanthraju161-max/leetcode/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
